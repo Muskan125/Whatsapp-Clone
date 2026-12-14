@@ -12,12 +12,31 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import com.practice.whatsappclone.ui.theme.presentation.components.ChatCard
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 @Composable
 fun ChatListScreen() {
+    val context = LocalContext.current
+
+    var chatList by remember {
+        mutableStateOf<List<Chat>>(emptyList())
+    }
+
+    LaunchedEffect(Unit) {
+//        chatList = withContext(Dispatchers.IO) {
+//            ChatRepository.getChats(context)
+//        }
+    }
     Column(
         modifier = Modifier.fillMaxSize(),
     ) {
@@ -44,6 +63,16 @@ fun ChatListScreen() {
 //                }
             }
         }
-        ChatCard()
+        LazyColumn(
+            modifier = Modifier.fillMaxSize()
+        ) {
+            items(
+                items = chatList,
+                key = { it.id }
+            ) { chat ->
+
+                ChatCard(chat = chat)
+            }
+        }
     }
 }

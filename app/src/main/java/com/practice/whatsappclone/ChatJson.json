@@ -1,0 +1,75 @@
+
+[
+  {
+    "id": 1,
+    "name": "Muskan Shaikh",
+    "lastMessage": "Hey! How are you?",
+    "timestamp": "4:20 PM",
+    "unreadCount": 2,
+    "isOnline": true,
+    "isMuted": false
+  },
+  {
+    "id": 2,
+    "name": "Rahul Sharma",
+    "lastMessage": "Let's meet tomorrow!",
+    "timestamp": "3:45 PM",
+    "unreadCount": 0,
+    "isOnline": false,
+    "isMuted": false
+  },
+  {
+    "id": 3,
+    "name": "Priya Patel",
+    "lastMessage": "Sent you the pictures ❤️",
+    "timestamp": "Yesterday",
+    "unreadCount": 5,
+    "isOnline": true,
+    "isMuted": false
+  },
+  {
+    "id": 4,
+    "name": "College Friends",
+    "lastMessage": "Aarav: Anyone coming today?",
+    "timestamp": "Yesterday",
+    "unreadCount": 12,
+    "isOnline": false,
+    "isMuted": true
+  },
+  {
+    "id": 5,
+    "name": "Sneha Joshi",
+    "lastMessage": "Thank you so much!",
+    "timestamp": "Monday",
+    "unreadCount": 0,
+    "isOnline": false,
+    "isMuted": false
+  },
+  {
+    "id": 6,
+    "name": "Family Group ❤️",
+    "lastMessage": "Mom: Dinner is ready",
+    "timestamp": "Monday",
+    "unreadCount": 3,
+    "isOnline": false,
+    "isMuted": true
+  },
+  {
+    "id": 7,
+    "name": "Amit Kumar",
+    "lastMessage": "Call me when you're free",
+    "timestamp": "Sunday",
+    "unreadCount": 0,
+    "isOnline": true,
+    "isMuted": false
+  },
+  {
+    "id": 8,
+    "name": "Travel Buddies ✈️",
+    "lastMessage": "Let's finalize the hotel",
+    "timestamp": "Saturday",
+    "unreadCount": 4,
+    "isOnline": false,
+    "isMuted": false
+  }
+]
