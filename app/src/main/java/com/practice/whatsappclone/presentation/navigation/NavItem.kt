@@ -1,4 +1,4 @@
-package com.practice.whatsappclone.ui.theme.presentation.navigation
+package com.practice.whatsappclone.presentation.navigation
 
 import androidx.compose.ui.graphics.vector.ImageVector
 

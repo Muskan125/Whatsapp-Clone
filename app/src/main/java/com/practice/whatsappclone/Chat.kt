@@ -1,4 +1,4 @@
-package com.practice.whatsappclone.data
+package com.practice.whatsappclone
 
 data class Chat(
     val id: Int,

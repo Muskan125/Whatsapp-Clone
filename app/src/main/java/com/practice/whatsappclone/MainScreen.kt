@@ -21,8 +21,9 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import com.practice.whatsappclone.ui.theme.presentation.navigation.NavItem
-import com.practice.whatsappclone.ui.theme.presentation.screens.ChatListScreen
+import com.practice.whatsappclone.presentation.navigation.NavItem
+import com.practice.whatsappclone.presentation.screens.ChatListScreen
+import com.practice.whatsappclone.presentation.screens.StatusScreen
 
 @Composable
 fun MainScreen(modifier: Modifier = Modifier) {
@@ -65,10 +66,10 @@ fun MainScreen(modifier: Modifier = Modifier) {
 fun ContentScreen(modifier: Modifier = Modifier, selectedIndex : Int) {
     Box(modifier = modifier.fillMaxSize()) {
         when (selectedIndex) {
-            0 -> ChatListScreen()
-            1 -> ChatListScreen()
-            2 -> ChatListScreen()
-            3 -> ChatListScreen()
-        }
+        0 -> ChatListScreen()
+        1 -> StatusScreen()
+        2 -> ChatListScreen()
+        3 -> ChatListScreen()
+    }
     }
 }

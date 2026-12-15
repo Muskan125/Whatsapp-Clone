@@ -1,4 +1,4 @@
-package com.practice.whatsappclone.ui.theme.presentation.components
+package com.practice.whatsappclone.presentation.components
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
@@ -15,9 +15,10 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.practice.whatsappclone.R
+import com.practice.whatsappclone.Chat
 
 @Composable
-fun ChatCard(){
+fun ChatCard(chat: Chat){
     Row(
         modifier = Modifier.fillMaxWidth(),
         verticalAlignment = Alignment.CenterVertically
@@ -38,11 +39,19 @@ fun ChatCard(){
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
-                Text("Muskan Shaikh")
-                Text("16:20")
+                Text(chat.name)
+                Text(chat.timestamp)
 
             }
-            Text("hello, how r u?")
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Text(chat.lastMessage)
+                if (chat.unreadCount > 0) {
+                    Text("${chat.unreadCount}")
+                }
+            }
         }
     }
 }

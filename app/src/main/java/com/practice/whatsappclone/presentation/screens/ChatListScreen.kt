@@ -1,4 +1,4 @@
-package com.practice.whatsappclone.ui.theme.presentation.screens
+package com.practice.whatsappclone.presentation.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material3.Icon
@@ -20,7 +21,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import com.practice.whatsappclone.ui.theme.presentation.components.ChatCard
+import com.practice.whatsappclone.Chat
+import com.practice.whatsappclone.presentation.ChatRepository
+import com.practice.whatsappclone.presentation.components.ChatCard
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -33,9 +36,9 @@ fun ChatListScreen() {
     }
 
     LaunchedEffect(Unit) {
-//        chatList = withContext(Dispatchers.IO) {
-//            ChatRepository.getChats(context)
-//        }
+        chatList = withContext(Dispatchers.IO) {
+            ChatRepository.getChats(context)
+        }
     }
     Column(
         modifier = Modifier.fillMaxSize(),
