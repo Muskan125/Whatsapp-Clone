@@ -24,6 +24,7 @@ import androidx.compose.ui.platform.LocalContext
 import com.practice.whatsappclone.Chat
 import com.practice.whatsappclone.presentation.ChatRepository
 import com.practice.whatsappclone.presentation.components.ChatCard
+import com.practice.whatsappclone.presentation.components.SearchBar
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -66,6 +67,7 @@ fun ChatListScreen() {
 //                }
             }
         }
+        SearchBar()
         LazyColumn(
             modifier = Modifier.fillMaxSize()
         ) {
