@@ -65,7 +65,7 @@ fun ChatListScreen() {
 //                IconButton( onClick = {}) {
 //                 Camera icon
 //                }
-            }
+                 }
         }
         SearchBar()
         LazyColumn(
